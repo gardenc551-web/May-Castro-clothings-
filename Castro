@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>May Castro Clothings</title>
+<style>
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f5efe6;color:#111}
+header{background:#7b1e3c;color:#fff;padding:20px;text-align:center}
+nav a{color:#fff;margin:0 10px;text-decoration:none;font-weight:bold}
+.hero{padding:60px 20px;text-align:center}
+.hero h1{font-size:48px;margin-bottom:10px}
+.button{background:#d4af37;color:#111;padding:12px 24px;border-radius:6px;text-decoration:none;font-weight:bold}
+.section{padding:40px 20px;max-width:1000px;margin:auto}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.card{background:#fff;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.1);padding:20px;text-align:center}
+footer{background:#111;color:#fff;text-align:center;padding:20px;margin-top:40px}
+input,textarea{width:100%;padding:10px;margin:8px 0;border-radius:4px;border:1px solid #ccc}
+</style>
+</head>
+<body>
+<header>
+<h2>May Castro Clothings</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#shop">Shop</a>
+<a href="#contact">Contact</a>
+</nav>
+</header><section class="hero" id="home">
+<h1>Elegance in Every Thread</h1>
+<p>Premium fashion for confident individuals.</p>
+<a class="button" href="#shop">Shop Now</a>
+</section><section class="section" id="about">
+<h2>About Us</h2>
+<p>May Castro Clothings is a fashion brand created to celebrate confidence, elegance, and individuality. We design timeless yet trendy pieces for people who want to look good and feel empowered.</p>
+</section><section class="section" id="shop">
+<h2>Our Collection</h2>
+<div class="products">
+<div class="card"><h3>Women's Wear</h3><p>Elegant dresses, skirts & sets.</p></div>
+<div class="card"><h3>Men's Wear</h3><p>Stylish shirts, polos & trousers.</p></div>
+<div class="card"><h3>Unisex</h3><p>Hoodies, T‑shirts & joggers.</p></div>
+<div class="card"><h3>Accessories</h3><p>Bags, belts & caps.</p></div>
+</div>
+</section><section class="section" id="contact">
+<h2>Contact Us</h2>
+<form onsubmit="event.preventDefault(); alert('Thank you! We will get back to you soon.');">
+<input type="text" placeholder="Your Name" required />
+<input type="email" placeholder="Your Email" required />
+<textarea placeholder="Your Message" required></textarea>
+<button class="button" type="submit">Send Message</button>
+</form>
+</section><footer>
+<p>&copy; 2026 May Castro Clothings. All rights reserved.</p>
+</footer>
+</body>
+</html>
